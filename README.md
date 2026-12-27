@@ -4,7 +4,7 @@
 
 Code, processed data and result tables for the study by Mohammad Hossein Sattarkhan (Industrial Engineering Department, Yazd University).
 
-DOI: https://doi.org/10.5281/zenodo.25696740
+DOI: https://doi.org/10.5281/zenodo.25696739
 
 ## The question
 

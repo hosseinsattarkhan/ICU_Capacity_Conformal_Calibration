@@ -9,7 +9,6 @@ authors:
     email: mh.sattarkhan@stu.yazd.ac.ir
 version: 1.0.0
 license: MIT
-# After the Zenodo release, remove "# " from the next two lines and fill them in:
-# doi: 10.5281/zenodo.XXXXXXX
-# date-released: YYYY-MM-DD
-# repository-code: "https://github.com/USERNAME/icu-surge-capacity"
+doi: 10.5281/zenodo.25696739
+date-released: 2026-12-27
+repository-code: "https://github.com/hosseinsattarkhan/ICU_Capacity_Conformal_Calibration"

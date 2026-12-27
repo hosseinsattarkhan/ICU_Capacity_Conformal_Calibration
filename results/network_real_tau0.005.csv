@@ -1,0 +1,9 @@
+rule,setting,beds_needed,pct_vs_best_nonDRO,ci_lo_beds,ci_hi_beds,beds_needed_quarter_pct,crc_unmet_pct,crc_beds,pct_days_path_not_nested
+proportional,proportional,942,0.0,0,0,1905,0.436,1513,0.0
+SAA+buffer buf-pooled,buf-pooled:0.5,947,0.6,1,12,1911,0.436,1519,75.3
+common quantile,common quantile,961,2.1,10,24,1932,0.433,1536,0.0
+net-pooled,net-pooled,983,4.4,17,57,1982,0.43,1558,68.5
+DRO net-pooled,net-pooled:0.1,997,5.9,19,81,2008,0.429,1575,64.3
+SAA+buffer buf-regional,buf-regional:0.5,1022,8.5,10,152,2073,0.436,1629,98.5
+DRO net-regional,net-regional:0.1,1053,11.9,59,173,2050,0.424,1669,93.6
+net-regional,net-regional,1061,12.6,62,190,2074,0.423,1696,94.7

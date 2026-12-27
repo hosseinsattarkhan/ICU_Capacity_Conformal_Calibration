@@ -1,0 +1,3 @@
+rule,eta,beds_needed,ci_lo,ci_hi,crc_unmet_pct,crc_beds
+proportional,0.0,942,0,0,0.436,1513
+online shares,0.03,939,-6,21,0.436,1535

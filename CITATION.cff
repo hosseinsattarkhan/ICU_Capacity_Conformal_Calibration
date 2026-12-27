@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "When Does Distributional Robustness Pay Off? Conformal Calibration of ICU Surge Capacity in Transfer Networks under Covariate-Dependent Demand Uncertainty (code and data)"
+type: software
+authors:
+  - family-names: Sattarkhan
+    given-names: Mohammad Hossein
+    affiliation: "Industrial Engineering Department, Yazd University, Yazd, Iran"
+    email: mh.sattarkhan@stu.yazd.ac.ir
+version: 1.0.0
+license: MIT
+# After the Zenodo release, remove "# " from the next two lines and fill them in:
+# doi: 10.5281/zenodo.XXXXXXX
+# date-released: YYYY-MM-DD
+# repository-code: "https://github.com/USERNAME/icu-surge-capacity"

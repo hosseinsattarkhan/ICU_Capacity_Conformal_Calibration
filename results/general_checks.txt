@@ -1,2 +1,0 @@
-vertex formula vs primal LP (rho=0), max gap: 2.8e-14; equal costs vs three terms: 0.0e+00
-dense dual search exceeds formula by at most 0.0e+00; formula exceeds search by at most 0.20 (grid coarseness)

@@ -1,2 +1,0 @@
-Prop 1 identity, max gap: 2.3e-13
-Prop 2 lower bound, largest violation: -9.2e-09; upper bound: -5.9e-02

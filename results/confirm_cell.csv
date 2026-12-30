@@ -1,0 +1,4 @@
+N,best_nonDRO,beds,best_DRO,DRO_beds,DRO_minus_nonDRO_pct,se,wins_of_40
+10,common quantile,919.3,DRO pooled,918.6,-0.01,0.16,21
+20,SAA+buffer regional,866.2,DRO regional,868.4,0.27,0.24,17
+45,SAA+buffer regional,827.4,DRO regional,828.0,0.04,0.2,19

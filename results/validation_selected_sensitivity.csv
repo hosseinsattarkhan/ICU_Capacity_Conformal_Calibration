@@ -1,0 +1,17 @@
+data,setting,val_nonDRO,test_beds_nonDRO,val_DRO,test_beds_DRO,DRO_vs_nonDRO_pct
+flu,base,SAA+buffer pooled,1727.0,DRO pooled,1756.2,1.69
+italy,base,SAA+buffer pooled,73.8,DRO pooled,74.1,0.48
+italy,tau 0,SAA+buffer pooled,76.4,DRO pooled,76.6,0.31
+italy,tau 2%,SAA+buffer pooled,68.7,DRO pooled,68.8,0.11
+italy,b=3,SAA+buffer pooled,73.7,DRO pooled,73.9,0.32
+italy,b=10,SAA+buffer pooled,73.8,DRO pooled,74.2,0.61
+italy,c=0.25,SAA+buffer pooled,73.8,DRO pooled,74.2,0.52
+italy,c=3,SAA+buffer pooled,73.6,DRO pooled,73.9,0.38
+italy,regional costs,SAA+buffer regional,67.9,DRO pooled,66.6,-1.92
+hhs,base,SAA+buffer regional,679.1,DRO pooled,714.1,5.15
+hhs,tau 0,proportional,895.2,DRO pooled,943.4,5.38
+hhs,tau 2%,SAA+buffer regional,596.5,DRO pooled,596.0,-0.07
+hhs,b=3,SAA+buffer regional,679.0,DRO pooled,709.2,4.44
+hhs,b=10,SAA+buffer regional,679.4,DRO pooled,720.5,6.05
+hhs,c=0.25,SAA+buffer regional,679.3,DRO pooled,716.3,5.46
+hhs,c=3,SAA+buffer pooled,673.9,DRO pooled,703.3,4.37

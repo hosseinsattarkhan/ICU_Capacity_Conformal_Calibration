@@ -1,0 +1,9 @@
+rule,adaptive_unmet_pct,adaptive_beds
+proportional,3.52,299.1
+common quantile,3.62,103.1
+SAA regional,3.55,109.6
+SAA pooled,3.61,104.3
+DRO regional,3.55,109.3
+DRO pooled,3.61,104.6
+SAA+buffer regional,3.56,108.5
+SAA+buffer pooled,3.62,104.4

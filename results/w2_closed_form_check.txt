@@ -1,0 +1,3 @@
+b=5 h=1 rho=0.5: formula value=2.441  LP value=2.440  LP at z-0.3/z+0.3 = 2.481/2.517
+b=9 h=1 rho=1.0: formula value=4.596  LP value=4.596  LP at z-0.3/z+0.3 = 4.654/4.654
+b=1 h=3 rho=0.5: formula value=1.752  LP value=1.751  LP at z-0.3/z+0.3 = 1.840/1.822

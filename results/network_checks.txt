@@ -1,0 +1,3 @@
+recourse formula vs transfer LP, max gap: 1.4e-14
+three-piece formula vs brute force, max gap: 2.8e-14
+solver suboptimality, max over 12 instances (per unit of total std dev): 0.0003

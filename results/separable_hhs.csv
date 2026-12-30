@@ -1,0 +1,9 @@
+rule,beds_needed,ci_lo_beds_vs_common,ci_hi_beds_vs_common,crc_unmet_pct,crc_beds,adaptive_unmet_pct,adaptive_beds
+proportional,408,-19,0,0.939,695,1.028,962
+common quantile,423,0,0,0.938,712,1.028,977
+regional SAA,490,0,145,0.936,810,1.026,1061
+DRO uniform|1,488,0,120,0.944,795,1.027,1029
+DRO regional|0.1,491,0,143,0.938,807,1.026,1055
+buffer regional|0.1,490,0,142,0.938,807,1.026,1056
+DRO pooled+regional|0.1,423,-5,3,0.936,713,1.027,976
+buffer pooled+regional|0.1,424,-6,5,0.933,717,1.026,978

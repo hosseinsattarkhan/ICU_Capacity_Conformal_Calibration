@@ -1,0 +1,17 @@
+rule,adaptive,target_pct,unmet_pct,pool
+SAA regional,False,5.59,7.02,3116
+SAA regional,True,5.59,6.08,5223
+SAA pooled,False,5.59,6.92,2882
+SAA pooled,True,5.59,6.08,4975
+proportional,False,5.59,6.73,2888
+proportional,True,5.59,5.99,5189
+pooled quantile,False,5.59,6.93,2878
+pooled quantile,True,5.59,6.09,4960
+DRO regional,False,5.59,7.01,3120
+DRO regional,True,5.59,6.08,5220
+SAA+buffer regional,False,5.59,6.89,2993
+SAA+buffer regional,True,5.59,6.06,5028
+DRO pooled,False,5.59,6.91,2888
+DRO pooled,True,5.59,6.08,4987
+SAA+buffer pooled,False,5.59,6.91,2850
+SAA+buffer pooled,True,5.59,6.07,4867

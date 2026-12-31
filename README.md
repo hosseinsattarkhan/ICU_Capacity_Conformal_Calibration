@@ -2,7 +2,7 @@
 
 Code, processed data and result tables for the study by Mohammad Hossein Sattarkhan.
 
-DOI: *add the DOI of the revised Zenodo release*
+[DOI: *add the DOI of the revised Zenodo release*](https://doi.org/10.5281/zenodo.25696739)
 
 ## The question
 
